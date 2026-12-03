@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         TH Management — Limit Mistake Finder
 // @namespace    th-management-limit-mistake-finder
-// @version      1.19
+// @version      1.20
 // @description  Проходит все страницы текущего фильтра, берёт тикеты в статусах Credited (M), Credited (Fraud) (M) и Closed (M) с транзакцией в статусе OK и сверяет Amount by receipt с лимитами метода (с учётом страны) со страницы Confluence «ЛИМИТЫ РУЧНЫЕ». Тикеты ниже/выше лимита выводятся списком и выгружаются в Excel.
 // @match        *://th-managment.com/*/admin/backoffice/paymentsupport*
 // @match        *://my-managment.com/*/admin/backoffice/paymentsupport*
@@ -28,7 +28,7 @@
   if (W.__lmf_loaded) return;
   W.__lmf_loaded = true;
 
-  const VERSION = '1.19';
+  const VERSION = '1.20';
 
   // ------------------------------------------------------------------
   // НАСТРОЙКИ
@@ -1899,9 +1899,9 @@
   const ui = { ready: false, tab: 'below', diagText: '' };
 
   const CSS = `
-    #lmf-fab{position:fixed;bottom:24px;right:160px;z-index:2147483640;display:flex;align-items:center;gap:7px;padding:10px 16px;border-radius:26px;background:rgba(18,14,35,.9);backdrop-filter:blur(16px);border:1px solid rgba(155,130,255,.5);color:#cbbcff;font:700 13px Arial,sans-serif;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5);user-select:none;}
-    #lmf-fab:hover{box-shadow:0 8px 32px rgba(0,0,0,.6),0 0 16px rgba(155,130,255,.3);}
-    #lmf-fab .dot{width:7px;height:7px;border-radius:50%;background:#9b82ff;}
+    #lmf-fab{position:fixed;bottom:24px;right:160px;z-index:2147483640;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(12,18,35,.9);border:1px solid rgba(155,130,255,.55);color:#d2c7ff;font:600 13px system-ui,Arial,sans-serif;line-height:1.2;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);user-select:none;white-space:nowrap;}
+    #lmf-fab:hover{border-color:#9b82ff;box-shadow:0 4px 14px rgba(0,0,0,.3),0 0 10px rgba(155,130,255,.35);}
+    #lmf-fab .dot{width:7px;height:7px;border-radius:50%;background:#9b82ff;flex-shrink:0;}
     #lmf-fab.busy .dot{animation:lmfpulse 1.2s ease-in-out infinite;box-shadow:0 0 6px #9b82ff;}
     #lmf-fab .cnt{background:#e5484d;color:#fff;border-radius:10px;padding:0 6px;font-size:11px;display:none;}
     @keyframes lmfpulse{0%,100%{opacity:1}50%{opacity:.3}}
