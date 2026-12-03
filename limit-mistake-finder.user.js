@@ -1899,7 +1899,7 @@
   const ui = { ready: false, tab: 'below', diagText: '' };
 
   const CSS = `
-    #lmf-fab{position:fixed;bottom:24px;right:160px;z-index:2147483640;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(12,18,35,.9);border:1px solid rgba(155,130,255,.55);color:#d2c7ff;font:600 13px system-ui,Arial,sans-serif;line-height:1.2;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);user-select:none;white-space:nowrap;}
+    #lmf-fab{position:fixed;bottom:104px;right:20px;z-index:2147483640;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(12,18,35,.9);border:1px solid rgba(155,130,255,.55);color:#d2c7ff;font:600 13px system-ui,Arial,sans-serif;line-height:1.2;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);user-select:none;white-space:nowrap;}
     #lmf-fab:hover{border-color:#9b82ff;box-shadow:0 4px 14px rgba(0,0,0,.3),0 0 10px rgba(155,130,255,.35);}
     #lmf-fab .dot{width:7px;height:7px;border-radius:50%;background:#9b82ff;flex-shrink:0;}
     #lmf-fab.busy .dot{animation:lmfpulse 1.2s ease-in-out infinite;box-shadow:0 0 6px #9b82ff;}
@@ -1944,7 +1944,7 @@
     #lmf-body .empty{padding:30px;text-align:center;color:#8a84b0;}
     #lmf-body pre{white-space:pre-wrap;font:12px/1.5 Consolas,monospace;color:#d8d2ff;margin:12px 0;}
     #lmf-foot{padding:8px 18px;border-top:1px solid rgba(255,255,255,.06);font-size:11px;color:#a8a1d6;min-height:16px;}
-    #lmf-toast{position:fixed;bottom:130px;right:24px;z-index:2147483647;padding:12px 18px;border-radius:12px;color:#eee;font:600 12px Arial,sans-serif;max-width:360px;box-shadow:0 8px 24px rgba(0,0,0,.5);pointer-events:none;}
+    #lmf-toast{position:fixed;bottom:150px;right:24px;z-index:2147483647;padding:12px 18px;border-radius:12px;color:#eee;font:600 12px Arial,sans-serif;max-width:360px;box-shadow:0 8px 24px rgba(0,0,0,.5);pointer-events:none;}
   `;
 
   function showToast(msg, type) {
